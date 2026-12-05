@@ -199,7 +199,7 @@ def render_dashboard_html(snapshot: dict[str, Any]) -> str:
       <div class="sub">Avellaneda–Stoikov Inventory Control · Causal Order-Flow Toxicity · Non-Bypassable Risk Gate</div>
     </div>
     <div class="badges">
-      <a class="badge" href="https://github.com/charansaigadi007-netizen/yubi" target="_blank" rel="noreferrer">GitHub Repo</a>
+      <a class="badge" href="https://github.com/Raghuvaran45/Yubi" target="_blank" rel="noreferrer">GitHub Repo</a>
       <span class="badge">Python 3.12</span>
       <span class="badge">24/24 Tests Passing</span>
     </div>
