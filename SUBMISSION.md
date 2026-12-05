@@ -4,7 +4,7 @@
 **Candidate Name:** Raya Raghuvaran  
 **Institution & Roll Identifier:** VIT-AP | 23BCE9386  
 **GitHub Repository Link:** https://github.com/Raghuvaran45/Yubi  
-**Live Deployment Link:** https://yubi-adversarial-market-making-agent-ho8tt6ci0.vercel.app/
+**Live Deployment Link:** https://yubi-adversarial-market-making-agent-ho8tt6ci0.vercel.app/  
 **Target Commit Hash:** Frozen HEAD on `main` (submitted via portal)    
 
 ## 1. Problem Definition
