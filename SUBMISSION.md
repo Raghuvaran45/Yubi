@@ -2,10 +2,10 @@
 
 **Submission Header:** Problem 3 – Adversarial Market-Making Agent  
 **Candidate Name:** Raya Raghuvaran  
-**Institution & Roll Identifier:** VIT-AP | 23BCE9386
-**GitHub Repository Link:** https://github.com/Raghuvaran45/Yubi 
+**Institution & Roll Identifier:** VIT-AP | 23BCE9386  
+**GitHub Repository Link:** https://github.com/Raghuvaran45/Yubi  
 **Live Deployment Link:** https://yubi-alpha.vercel.app  
-**Target Commit Hash:** Frozen HEAD on `main` (submitted via portal)  
+**Target Commit Hash:** Frozen HEAD on `main` (submitted via portal)    
 
 ## 1. Problem Definition
 Automated market makers earn the bid-ask spread by posting continuous two-sided quotes, but lose capital to adverse selection from informed order flow, inventory accumulation during trends, and sudden liquidity shocks. The objective is a deterministic, non-overfitted Python 3.12 market-making system that adapts quotes causally, enforces hard risk limits under latency, and beats a fixed-spread baseline across unseen regimes and adversaries.
