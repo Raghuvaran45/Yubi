@@ -3,7 +3,7 @@
 **Submission Header:** Problem 3 – Adversarial Market-Making Agent  
 **Candidate Name:** Raya Raghuvaran  
 **Institution & Roll Identifier:** VIT-AP | 23BCE9386
-**GitHub Repository Link:** https://github.com/charansaigadi007-netizen/yubi  
+**GitHub Repository Link:** https://github.com/Raghuvaran45/Yubi 
 **Live Deployment Link:** https://yubi-alpha.vercel.app  
 **Target Commit Hash:** Frozen HEAD on `main` (submitted via portal)  
 
