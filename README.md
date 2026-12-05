@@ -1,6 +1,6 @@
 # Yubi Adversarial Market-Making Agent (`yubi-adversarial-market-maker`)
 
-- **Live Vercel Dashboard**: https://yubi-alpha.vercel.app
+- **Live Vercel Dashboard**: https://yubi-adversarial-market-making-agent-ho8tt6ci0.vercel.app/
 - **GitHub Repository**:https://github.com/Raghuvaran45/Yubi
 
 A modular, event-driven automated market-making system engineered in Python 3.12 to generate competitive two-sided liquidity while defending against adverse selection, toxic order flow, inventory accumulation, and adversarial trading strategies.
