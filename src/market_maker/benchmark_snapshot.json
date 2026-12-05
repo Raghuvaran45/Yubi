@@ -1,0 +1,423 @@
+{
+  "environment": {
+    "python_version": "3.12.14",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "numpy_version": "2.5.5",
+    "pandas_version": "3.1.2"
+  },
+  "parameters": {
+    "horizon_steps": 1200,
+    "initial_price": 100.0,
+    "tick_size": 0.01,
+    "initial_capital": 100000.0,
+    "maker_fee_bps": 0.5,
+    "taker_fee_bps": 2.0,
+    "submit_latency_steps": 1,
+    "cancel_latency_steps": 1,
+    "dev_seeds": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005
+    ],
+    "eval_seeds": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010
+    ],
+    "tournament_seeds": [
+      3001,
+      3002,
+      3003,
+      3004,
+      3005
+    ]
+  },
+  "development_summary": {
+    "AdaptiveAdversarialMM": {
+      "episodes": 35,
+      "net_pnl_mean": -9.6379,
+      "net_pnl_std": 52.6129,
+      "net_pnl_95ci": 18.0732,
+      "sharpe_mean": 0.6191,
+      "sharpe_std": 2.4647,
+      "sharpe_95ci": 0.8466,
+      "max_drawdown_mean": 38.6544,
+      "spread_capture_mean": 46.9176,
+      "adverse_selection_loss_mean": 75.2655,
+      "markout_5_bps_mean": 0.9086,
+      "risk_violations_total": 0,
+      "halts_total": 0
+    },
+    "BaselineFixedSpread": {
+      "episodes": 35,
+      "net_pnl_mean": -68.1721,
+      "net_pnl_std": 72.2736,
+      "net_pnl_95ci": 24.8268,
+      "sharpe_mean": -1.6222,
+      "sharpe_std": 1.7926,
+      "sharpe_95ci": 0.6158,
+      "max_drawdown_mean": 98.8186,
+      "spread_capture_mean": 141.7325,
+      "adverse_selection_loss_mean": 443.133,
+      "markout_5_bps_mean": -0.1777,
+      "risk_violations_total": 0,
+      "halts_total": 0
+    },
+    "InventoryOnlyMM": {
+      "episodes": 35,
+      "net_pnl_mean": -73.9001,
+      "net_pnl_std": 106.2062,
+      "net_pnl_95ci": 36.4831,
+      "sharpe_mean": -1.0365,
+      "sharpe_std": 1.7271,
+      "sharpe_95ci": 0.5933,
+      "max_drawdown_mean": 114.1847,
+      "spread_capture_mean": 99.273,
+      "adverse_selection_loss_mean": 226.2131,
+      "markout_5_bps_mean": -0.9301,
+      "risk_violations_total": 0,
+      "halts_total": 0
+    }
+  },
+  "out_of_sample_summary": {
+    "AdaptiveAdversarialMM": {
+      "episodes": 70,
+      "net_pnl_mean": -25.0855,
+      "net_pnl_std": 97.8081,
+      "net_pnl_95ci": 23.3215,
+      "sharpe_mean": 0.0458,
+      "sharpe_std": 2.1646,
+      "sharpe_95ci": 0.5161,
+      "max_drawdown_mean": 58.5413,
+      "spread_capture_mean": 44.6343,
+      "adverse_selection_loss_mean": 80.7793,
+      "markout_5_bps_mean": -0.5064,
+      "risk_violations_total": 0,
+      "halts_total": 0
+    },
+    "BaselineFixedSpread": {
+      "episodes": 70,
+      "net_pnl_mean": -71.8911,
+      "net_pnl_std": 75.9068,
+      "net_pnl_95ci": 18.0993,
+      "sharpe_mean": -1.6961,
+      "sharpe_std": 1.9236,
+      "sharpe_95ci": 0.4587,
+      "max_drawdown_mean": 107.0569,
+      "spread_capture_mean": 138.5705,
+      "adverse_selection_loss_mean": 430.8908,
+      "markout_5_bps_mean": -0.1641,
+      "risk_violations_total": 0,
+      "halts_total": 0
+    },
+    "InventoryOnlyMM": {
+      "episodes": 70,
+      "net_pnl_mean": -65.3633,
+      "net_pnl_std": 102.6906,
+      "net_pnl_95ci": 24.4857,
+      "sharpe_mean": -1.0067,
+      "sharpe_std": 2.3315,
+      "sharpe_95ci": 0.5559,
+      "max_drawdown_mean": 99.3496,
+      "spread_capture_mean": 101.438,
+      "adverse_selection_loss_mean": 222.9299,
+      "markout_5_bps_mean": -0.4733,
+      "risk_violations_total": 0,
+      "halts_total": 0
+    }
+  },
+  "out_of_sample_by_regime": {
+    "adversarial_informed": {
+      "AdaptiveAdversarialMM": {
+        "net_pnl_mean": -28.5262,
+        "net_pnl_std": 50.9181,
+        "sharpe_mean": -0.8288,
+        "max_drawdown_mean": 44.3741,
+        "adverse_selection_loss_mean": 79.2761
+      },
+      "BaselineFixedSpread": {
+        "net_pnl_mean": -103.6233,
+        "net_pnl_std": 64.4639,
+        "sharpe_mean": -2.3273,
+        "max_drawdown_mean": 127.1588,
+        "adverse_selection_loss_mean": 432.2398
+      },
+      "InventoryOnlyMM": {
+        "net_pnl_mean": -108.4302,
+        "net_pnl_std": 81.8177,
+        "sharpe_mean": -2.6958,
+        "max_drawdown_mean": 121.8496,
+        "adverse_selection_loss_mean": 284.062
+      }
+    },
+    "high_volatility": {
+      "AdaptiveAdversarialMM": {
+        "net_pnl_mean": -37.7687,
+        "net_pnl_std": 93.7348,
+        "sharpe_mean": -0.5587,
+        "max_drawdown_mean": 64.326,
+        "adverse_selection_loss_mean": 54.2627
+      },
+      "BaselineFixedSpread": {
+        "net_pnl_mean": -113.992,
+        "net_pnl_std": 84.2055,
+        "sharpe_mean": -1.4928,
+        "max_drawdown_mean": 172.0455,
+        "adverse_selection_loss_mean": 955.9306
+      },
+      "InventoryOnlyMM": {
+        "net_pnl_mean": -146.7387,
+        "net_pnl_std": 137.5621,
+        "sharpe_mean": -2.1936,
+        "max_drawdown_mean": 183.386,
+        "adverse_selection_loss_mean": 285.9776
+      }
+    },
+    "liquidity_shock": {
+      "AdaptiveAdversarialMM": {
+        "net_pnl_mean": -93.9877,
+        "net_pnl_std": 203.3654,
+        "sharpe_mean": -1.2927,
+        "max_drawdown_mean": 159.5281,
+        "adverse_selection_loss_mean": 116.9916
+      },
+      "BaselineFixedSpread": {
+        "net_pnl_mean": -56.6874,
+        "net_pnl_std": 76.4853,
+        "sharpe_mean": -1.0919,
+        "max_drawdown_mean": 112.1765,
+        "adverse_selection_loss_mean": 475.1266
+      },
+      "InventoryOnlyMM": {
+        "net_pnl_mean": -172.4356,
+        "net_pnl_std": 103.4885,
+        "sharpe_mean": -2.1211,
+        "max_drawdown_mean": 231.3336,
+        "adverse_selection_loss_mean": 298.4498
+      }
+    },
+    "low_liquidity": {
+      "AdaptiveAdversarialMM": {
+        "net_pnl_mean": 35.9045,
+        "net_pnl_std": 8.2142,
+        "sharpe_mean": 3.3714,
+        "max_drawdown_mean": 8.9032,
+        "adverse_selection_loss_mean": 53.0223
+      },
+      "BaselineFixedSpread": {
+        "net_pnl_mean": 8.0875,
+        "net_pnl_std": 39.8364,
+        "sharpe_mean": 0.3438,
+        "max_drawdown_mean": 37.986,
+        "adverse_selection_loss_mean": 211.0725
+      },
+      "InventoryOnlyMM": {
+        "net_pnl_mean": 33.3277,
+        "net_pnl_std": 12.7705,
+        "sharpe_mean": 2.3496,
+        "max_drawdown_mean": 32.9144,
+        "adverse_selection_loss_mean": 129.2321
+      }
+    },
+    "normal": {
+      "AdaptiveAdversarialMM": {
+        "net_pnl_mean": 12.5146,
+        "net_pnl_std": 31.0355,
+        "sharpe_mean": 1.6237,
+        "max_drawdown_mean": 21.821,
+        "adverse_selection_loss_mean": 70.424
+      },
+      "BaselineFixedSpread": {
+        "net_pnl_mean": -34.4178,
+        "net_pnl_std": 35.8859,
+        "sharpe_mean": -1.2883,
+        "max_drawdown_mean": 56.9357,
+        "adverse_selection_loss_mean": 262.7096
+      },
+      "InventoryOnlyMM": {
+        "net_pnl_mean": 8.2647,
+        "net_pnl_std": 29.6182,
+        "sharpe_mean": 0.9155,
+        "max_drawdown_mean": 19.6808,
+        "adverse_selection_loss_mean": 161.0455
+      }
+    },
+    "price_jump": {
+      "AdaptiveAdversarialMM": {
+        "net_pnl_mean": -55.6311,
+        "net_pnl_std": 79.4518,
+        "sharpe_mean": -1.5483,
+        "max_drawdown_mean": 85.4161,
+        "adverse_selection_loss_mean": 123.918
+      },
+      "BaselineFixedSpread": {
+        "net_pnl_mean": -65.9932,
+        "net_pnl_std": 61.7066,
+        "sharpe_mean": -1.4745,
+        "max_drawdown_mean": 99.3198,
+        "adverse_selection_loss_mean": 400.2605
+      },
+      "InventoryOnlyMM": {
+        "net_pnl_mean": -55.892,
+        "net_pnl_std": 30.217,
+        "sharpe_mean": -2.3137,
+        "max_drawdown_mean": 72.1807,
+        "adverse_selection_loss_mean": 232.1778
+      }
+    },
+    "trending": {
+      "AdaptiveAdversarialMM": {
+        "net_pnl_mean": -8.1044,
+        "net_pnl_std": 27.1116,
+        "sharpe_mean": -0.4458,
+        "max_drawdown_mean": 25.4207,
+        "adverse_selection_loss_mean": 67.5606
+      },
+      "BaselineFixedSpread": {
+        "net_pnl_mean": -136.6112,
+        "net_pnl_std": 60.746,
+        "sharpe_mean": -4.5417,
+        "max_drawdown_mean": 143.776,
+        "adverse_selection_loss_mean": 278.8958
+      },
+      "InventoryOnlyMM": {
+        "net_pnl_mean": -15.6394,
+        "net_pnl_std": 26.7899,
+        "sharpe_mean": -0.988,
+        "max_drawdown_mean": 34.1023,
+        "adverse_selection_loss_mean": 169.5646
+      }
+    }
+  },
+  "tournament_leaderboard": [
+    {
+      "scenario": "CombinedAdversarial",
+      "agent": "AdaptiveAdversarialMM",
+      "mean_net_pnl": -32.248101082000275,
+      "std_net_pnl": 22.83323375521216,
+      "mean_sharpe": -1.1587713017045427,
+      "mean_max_drawdown": 52.13230728699709,
+      "mean_spread_capture": 58.000729999999656,
+      "mean_adverse_loss": 118.99169999999978,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    },
+    {
+      "scenario": "CombinedAdversarial",
+      "agent": "BaselineFixedSpread",
+      "mean_net_pnl": -120.8159767819981,
+      "std_net_pnl": 43.49138252395251,
+      "mean_sharpe": -2.262762947729426,
+      "mean_max_drawdown": 137.64845510006998,
+      "mean_spread_capture": 154.03600000000077,
+      "mean_adverse_loss": 516.4586100000009,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    },
+    {
+      "scenario": "InformedTrader",
+      "agent": "AdaptiveAdversarialMM",
+      "mean_net_pnl": -8.171906873998969,
+      "std_net_pnl": 30.64008513703103,
+      "mean_sharpe": -0.30061195165958454,
+      "mean_max_drawdown": 29.107922203984344,
+      "mean_spread_capture": 30.814950000000486,
+      "mean_adverse_loss": 73.90891000000069,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    },
+    {
+      "scenario": "InformedTrader",
+      "agent": "BaselineFixedSpread",
+      "mean_net_pnl": -197.55424405400052,
+      "std_net_pnl": 40.59290197424251,
+      "mean_sharpe": -4.369268619338895,
+      "mean_max_drawdown": 207.92512068707438,
+      "mean_spread_capture": 135.2288900000012,
+      "mean_adverse_loss": 572.9233500000004,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    },
+    {
+      "scenario": "InventoryExploitation",
+      "agent": "AdaptiveAdversarialMM",
+      "mean_net_pnl": -5.738274443999825,
+      "std_net_pnl": 41.930061632680584,
+      "mean_sharpe": -0.047604526363802614,
+      "mean_max_drawdown": 37.11467484798923,
+      "mean_spread_capture": 10.40438000000007,
+      "mean_adverse_loss": 25.632609999999914,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    },
+    {
+      "scenario": "InventoryExploitation",
+      "agent": "BaselineFixedSpread",
+      "mean_net_pnl": -99.47488369100009,
+      "std_net_pnl": 80.03609160332647,
+      "mean_sharpe": -0.9371475866504984,
+      "mean_max_drawdown": 172.02323672499625,
+      "mean_spread_capture": 209.4548000000006,
+      "mean_adverse_loss": 983.2190300000015,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    },
+    {
+      "scenario": "LiquidityShock",
+      "agent": "BaselineFixedSpread",
+      "mean_net_pnl": -151.45649493500437,
+      "std_net_pnl": 20.26517759221528,
+      "mean_sharpe": -2.4825073288526034,
+      "mean_max_drawdown": 171.5704536671372,
+      "mean_spread_capture": 136.13989999999947,
+      "mean_adverse_loss": 498.55666,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    },
+    {
+      "scenario": "LiquidityShock",
+      "agent": "AdaptiveAdversarialMM",
+      "mean_net_pnl": -208.8212426629988,
+      "std_net_pnl": 167.07678648720722,
+      "mean_sharpe": -1.5863574929405295,
+      "mean_max_drawdown": 255.9708343539969,
+      "mean_spread_capture": 99.87174999999984,
+      "mean_adverse_loss": 228.31317999999973,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    },
+    {
+      "scenario": "MomentumSweep",
+      "agent": "AdaptiveAdversarialMM",
+      "mean_net_pnl": -11.692692376999688,
+      "std_net_pnl": 24.21606965055211,
+      "mean_sharpe": -0.7725517492959222,
+      "mean_max_drawdown": 27.47070007798029,
+      "mean_spread_capture": 49.73769999999989,
+      "mean_adverse_loss": 59.872810000000435,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    },
+    {
+      "scenario": "MomentumSweep",
+      "agent": "BaselineFixedSpread",
+      "mean_net_pnl": -145.51527616899767,
+      "std_net_pnl": 33.652913308007655,
+      "mean_sharpe": -4.612135349056123,
+      "mean_max_drawdown": 156.31635925204318,
+      "mean_spread_capture": 125.4159600000011,
+      "mean_adverse_loss": 300.74746000000016,
+      "total_risk_violations": 0,
+      "halt_count": 0
+    }
+  ]
+}

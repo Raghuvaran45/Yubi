@@ -1,0 +1,76 @@
+simulation:
+  horizon_steps: 1200
+  dt: 1.0
+  initial_price: 100.0
+  tick_size: 0.01
+  initial_capital: 100000.0
+  maker_fee_bps: 0.5
+  taker_fee_bps: 2.0
+  submit_latency_steps: 1
+  cancel_latency_steps: 2
+  dev_seeds: [1101, 1102, 1103]
+  eval_seeds: [2101, 2102, 2103, 2104, 2105]
+  tournament_seeds: [3101, 3102, 3103, 3104, 3105]
+
+market:
+  base_volatility: 0.0010
+  background_spread_ticks: 10
+  background_levels: 4
+  background_level_size: 12.0
+  uninformed_arrival_rate: 1.8
+  spread_sensitivity_kappa: 10.0
+  informed_arrival_prob: 0.22
+  informed_lookahead_steps: 3
+  informed_size_mean: 12.0
+  stale_data_max_age_steps: 5
+
+fair_value:
+  imbalance_weight: 0.40
+  momentum_ewma_alpha: 0.20
+  momentum_weight: 0.12
+  vol_ewma_alpha: 0.12
+  min_volatility: 0.0002
+  max_volatility: 0.08
+  trade_flow_alpha: 0.30
+  trade_flow_weight: 0.03
+
+toxicity:
+  window_size: 20
+  ewma_alpha: 0.30
+  large_trade_z_threshold: 1.8
+  intensity_spike_ratio: 1.8
+  markout_horizon_steps: 3
+  flow_weight: 0.65
+  markout_weight: 0.35
+  enter_elevated: 0.38
+  exit_elevated: 0.28
+  enter_toxic: 0.62
+  exit_toxic: 0.45
+  min_dwell_steps: 3
+
+strategy:
+  gamma: 0.045
+  kappa: 18.0
+  horizon_tau: 15.0
+  base_quote_size: 8.0
+  min_quote_size: 2.0
+  min_half_spread_ticks: 3
+  max_half_spread_ticks: 60
+  volatility_spread_mult: 2.2
+  toxicity_spread_mult: 3.2
+  toxicity_skew_mult: 2.5
+  liquidity_spread_mult: 1.0
+  requote_threshold_ticks: 1
+  baseline_half_spread_ticks: 2
+  baseline_quote_size: 10.0
+
+risk:
+  max_abs_inventory: 60.0
+  soft_inventory_ratio: 0.50
+  max_quote_size: 20.0
+  max_open_orders: 6
+  max_order_notional: 4000.0
+  max_permitted_spread_bps: 350.0
+  max_session_loss: 900.0
+  max_drawdown: 1100.0
+  holding_cost_bps_per_step: 0.03
